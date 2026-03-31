@@ -1,0 +1,219 @@
+[
+  {
+    "doc_id": "doc_001",
+    "doc_type": "rent_roll",
+    "fields": {
+      "property_name": "Oakwood Apartments",
+      "total_units": 48,
+      "occupied_units": 44,
+      "vacancy_rate": 0.0833,
+      "gross_potential_rent": 87600.00,
+      "effective_gross_income": 80250.00,
+      "tenants": [
+        { "name": "Jordan Mills", "unit": "1A", "monthly_rent": 1825.00, "lease_start": "2023-03-01", "lease_end": "2024-02-29" },
+        { "name": "Priya Nair", "unit": "2B", "monthly_rent": 1950.00, "lease_start": "2022-09-01", "lease_end": "2024-08-31" },
+        { "name": "Carlos Reyes", "unit": "3C", "monthly_rent": 2100.00, "lease_start": "2023-07-01", "lease_end": "2025-06-30" }
+      ]
+    }
+  },
+  {
+    "doc_id": "doc_002",
+    "doc_type": "t12_financial",
+    "fields": {
+      "property_name": "Riverside Plaza",
+      "reporting_period_start": "2023-01-01",
+      "reporting_period_end": "2023-12-31",
+      "net_operating_income": 412500.00,
+      "total_revenue": 598000.00,
+      "operating_expenses": 185500.00,
+      "expense_ratio": 0.3102,
+      "cap_rate": 0.0625,
+      "line_items": {
+        "repairs_and_maintenance": 28400.00,
+        "property_management_fee": 17940.00,
+        "insurance": 12200.00,
+        "property_tax": 63800.00,
+        "utilities": 23160.00
+      }
+    }
+  },
+  {
+    "doc_id": "doc_003",
+    "doc_type": "rent_roll",
+    "fields": {
+      "property_name": "The Meridian",
+      "total_units": 12,
+      "occupied_units": 12,
+      "vacancy_rate": 0.0,
+      "gross_potential_rent": 31200.00,
+      "effective_gross_income": 31200.00,
+      "tenants": [
+        { "name": "Amara Osei", "unit": "101", "monthly_rent": 2600.00, "lease_start": "2022-01-01", "lease_end": "2024-12-31" },
+        { "name": "Tom Whitfield", "unit": "102", "monthly_rent": 2600.00, "lease_start": "2023-02-01", "lease_end": "2025-01-31" },
+        { "name": "Fatima Al-Hassan", "unit": "201", "monthly_rent": 2600.00, "lease_start": "2021-06-01", "lease_end": "2024-05-31" }
+      ]
+    }
+  },
+  {
+    "doc_id": "doc_004",
+    "doc_type": "t12_financial",
+    "fields": {
+      "property_name": "Harbor View Complex",
+      "reporting_period_start": "2022-07-01",
+      "reporting_period_end": "2023-06-30",
+      "net_operating_income": 289000.00,
+      "total_revenue": 441000.00,
+      "operating_expenses": 152000.00,
+      "expense_ratio": 0.3447,
+      "cap_rate": 0.0541,
+      "line_items": {
+        "repairs_and_maintenance": 19500.00,
+        "property_management_fee": 13230.00,
+        "insurance": 9800.00,
+        "property_tax": 54200.00,
+        "utilities": 18900.00
+      }
+    }
+  },
+  {
+    "doc_id": "doc_005",
+    "doc_type": "rent_roll",
+    "fields": {
+      "property_name": "Sunset Gardens",
+      "total_units": 24,
+      "occupied_units": 21,
+      "vacancy_rate": 0.125,
+      "gross_potential_rent": 52800.00,
+      "effective_gross_income": 46200.00,
+      "tenants": [
+        { "name": "Diana Chen", "unit": "A1", "monthly_rent": 2200.00, "lease_start": "2023-05-01", "lease_end": "2024-04-30" },
+        { "name": "Marcus Webb", "unit": "B3", "monthly_rent": 2200.00, "lease_start": "2022-11-01", "lease_end": "2024-10-31" },
+        { "name": "Isabelle Fontaine", "unit": "C2", "monthly_rent": 2200.00, "lease_start": "2023-01-01", "lease_end": "2023-12-31" }
+      ]
+    }
+  },
+  {
+    "doc_id": "doc_006",
+    "doc_type": "appraisal",
+    "fields": {
+      "property_name": "Greenfield Office Park",
+      "appraised_value": 6750000.00,
+      "appraisal_date": "2023-09-15",
+      "approach": "income",
+      "stabilized_noi": 421875.00,
+      "cap_rate_applied": 0.0625,
+      "comparable_sales": [
+        { "address": "220 Commerce Blvd", "sale_price": 6200000.00, "sale_date": "2023-04-10" },
+        { "address": "88 Industrial Way", "sale_price": 7100000.00, "sale_date": "2023-01-22" }
+      ]
+    }
+  },
+  {
+    "doc_id": "doc_007",
+    "doc_type": "t12_financial",
+    "fields": {
+      "property_name": "Northgate Retail Center",
+      "reporting_period_start": "2023-01-01",
+      "reporting_period_end": "2023-12-31",
+      "net_operating_income": 178000.00,
+      "total_revenue": 267000.00,
+      "operating_expenses": 89000.00,
+      "expense_ratio": 0.3333,
+      "cap_rate": 0.0712,
+      "line_items": {
+        "repairs_and_maintenance": 11200.00,
+        "property_management_fee": 8010.00,
+        "insurance": 6700.00,
+        "property_tax": 38500.00,
+        "utilities": 9800.00
+      }
+    }
+  },
+  {
+    "doc_id": "doc_008",
+    "doc_type": "rent_roll",
+    "fields": {
+      "property_name": "Elmwood Residences",
+      "total_units": 36,
+      "occupied_units": 33,
+      "vacancy_rate": 0.0833,
+      "gross_potential_rent": 75600.00,
+      "effective_gross_income": 69300.00,
+      "tenants": [
+        { "name": "Yuki Tanaka", "unit": "10", "monthly_rent": 2100.00, "lease_start": "2022-08-01", "lease_end": "2024-07-31" },
+        { "name": "Ronnie Baptiste", "unit": "14", "monthly_rent": 2100.00, "lease_start": "2023-04-01", "lease_end": "2025-03-31" },
+        { "name": "Siobhan Murphy", "unit": "22", "monthly_rent": 2100.00, "lease_start": "2021-10-01", "lease_end": "2023-09-30" }
+      ]
+    }
+  },
+  {
+    "doc_id": "doc_009",
+    "doc_type": "appraisal",
+    "fields": {
+      "property_name": "Cedar Brook Mixed-Use",
+      "appraised_value": 3200000.00,
+      "appraisal_date": "2023-06-01",
+      "approach": "sales_comparison",
+      "stabilized_noi": null,
+      "cap_rate_applied": null,
+      "comparable_sales": [
+        { "address": "14 Birch Lane", "sale_price": 3050000.00, "sale_date": "2023-02-14" },
+        { "address": "900 Maple St", "sale_price": 3380000.00, "sale_date": "2022-11-30" }
+      ]
+    }
+  },
+  {
+    "doc_id": "doc_010",
+    "doc_type": "t12_financial",
+    "fields": {
+      "property_name": "Pinnacle Tower",
+      "reporting_period_start": "2023-03-01",
+      "reporting_period_end": "2024-02-29",
+      "net_operating_income": 1045000.00,
+      "total_revenue": 1580000.00,
+      "operating_expenses": 535000.00,
+      "expense_ratio": 0.3386,
+      "cap_rate": 0.0580,
+      "line_items": {
+        "repairs_and_maintenance": 67000.00,
+        "property_management_fee": 47400.00,
+        "insurance": 31500.00,
+        "property_tax": 198000.00,
+        "utilities": 72000.00
+      }
+    }
+  },
+  {
+    "doc_id": "doc_011",
+    "doc_type": "rent_roll",
+    "fields": {
+      "property_name": "Lakeview Commons",
+      "total_units": 60,
+      "occupied_units": 57,
+      "vacancy_rate": 0.05,
+      "gross_potential_rent": 114000.00,
+      "effective_gross_income": 108300.00,
+      "tenants": [
+        { "name": "Hiroshi Yamamoto", "unit": "301", "monthly_rent": 1900.00, "lease_start": "2023-06-01", "lease_end": "2024-05-31" },
+        { "name": "Grace O'Brien", "unit": "412", "monthly_rent": 1900.00, "lease_start": "2022-12-01", "lease_end": "2024-11-30" },
+        { "name": "Kwame Asante", "unit": "118", "monthly_rent": 1900.00, "lease_start": "2023-09-01", "lease_end": "2024-08-31" }
+      ]
+    }
+  },
+  {
+    "doc_id": "doc_012",
+    "doc_type": "appraisal",
+    "fields": {
+      "property_name": "Westfield Industrial",
+      "appraised_value": 9100000.00,
+      "appraisal_date": "2024-01-08",
+      "approach": "income",
+      "stabilized_noi": 546000.00,
+      "cap_rate_applied": 0.060,
+      "comparable_sales": [
+        { "address": "55 Freight Rd", "sale_price": 8700000.00, "sale_date": "2023-10-05" },
+        { "address": "200 Logistics Dr", "sale_price": 9450000.00, "sale_date": "2023-08-19" }
+      ]
+    }
+  }
+]
